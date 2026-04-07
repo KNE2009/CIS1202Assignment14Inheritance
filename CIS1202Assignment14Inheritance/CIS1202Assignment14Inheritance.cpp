@@ -9,7 +9,7 @@
 #include "Truck.h"
 
 int main() {
-
+	//Vehicle class
 	cout << "Vehicle Program" << endl
 		<< "\nVehicle:" << endl
 		<< "Enter the manufacturer: ";
@@ -19,6 +19,7 @@ int main() {
 	Vehicle vehicle(manufacturer, yearBuilt);
 	vehicle.displayInfo();
 
+	//Car class
 	cout << "\n\nCar:" << endl
 		<< "Enter the manufacturer: ";
 	cin.ignore();
@@ -28,6 +29,7 @@ int main() {
 	Car car(manufacturer, yearBuilt, doors);
 	car.displayInfo();
 
+	//Truck class
 	cout << "\n\nTruck:" << endl
 		<< "Enter the manufacturer: ";
 	cin.ignore();
@@ -37,5 +39,6 @@ int main() {
 	Truck truck(manufacturer, yearBuilt, towingCapacity);
 	truck.displayInfo();
 
+	//Ends program gracefully
 	endProgram();
 }
